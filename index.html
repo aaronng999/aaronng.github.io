@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aaron Ng — Portfolio</title>
+
+  <!-- SEO Meta -->
+  <meta name="description" content="Aaron Ng - Student and aspiring developer. Explore projects, skills, and contact information.">
+
+  <!-- Open Graph (for LinkedIn, Facebook, etc.) -->
+  <meta property="og:title" content="Aaron Ng — Portfolio">
+  <meta property="og:description" content="Portfolio showcasing Aaron Ng’s projects, skills, and contact info.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aaronng.github.io/">
+  <meta property="og:image" content="https://aaronng.github.io/project1.jpg"> <!-- TODO: Replace with a real hosted image -->
+
+  <!-- Structured Data (JSON-LD for Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aaron Ng",
+    "url": "https://aaronng.github.io/",
+    "sameAs": [
+      "https://www.linkedin.com/in/aaron-ng-bba32517a/",
+      "mailto:aaronng@arizona.edu",
+      "https://github.com/aaronng999"
+    ],
+    "jobTitle": "Student | Aspiring Developer",
+    "description": "Driven student passionate about technology, innovation, and real-world impact."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --accent: #0077b5;
+    }
+    [data-theme="dark"] {
+      --bg: #111111;
+      --text: #f0f0f0;
+      --accent: #00aaff;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      line-height: 1.6;
+      transition: background 0.3s, color 0.3s;
+    }
+    header, footer {
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.25rem;
+    }
+    h2 {
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+      padding-bottom: 0.25rem;
+      margin-top: 2rem;
+    }
+    .role {
+      font-size: 1.1rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .toggle {
+      background: none;
+      border: 1px solid var(--accent);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      color: var(--accent);
+      cursor: pointer;
+      margin-top: 1rem;
+    }
+    .projects {
+      display: grid;
+      gap: 2rem;
+      padding: 2rem 1rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .project {
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 1.5rem;
+      background-color: rgba(0, 0, 0, 0.02);
+      transition: transform 0.2s;
+    }
+    .project:hover {
+      transform: translateY(-4px);
+    }
+    .project img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      max-height: 250px;
+      object-fit: cover;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:focus {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+    footer a {
+      margin: 0 0.5rem;
+    }
+    @media (max-width: 600px) {
+      .projects {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Aaron Ng</h1>
+    <p class="role">Student | Aspiring Developer</p>
+    <p>Driven student passionate about technology, innovation, and real-world impact.</p>
+    <button class="toggle" onclick="toggleTheme()">Toggle Light/Dark</button>
+  </header>
+
+  <main>
+    <section class="about" style="text-align:center; max-width:700px; margin:0 auto; padding:1rem;">
+      <h2>About</h2>
+      <p>I’m a motivated student focused on building efficient, user-friendly solutions through design and code. I thrive on learning new technologies and applying them to create real-world impact.</p>
+    </section>
+
+    <section class="projects">
+      <h2>Projects</h2>
+
+      <!-- TODO: Replace with your actual project image + link -->
+      <div class="project">
+        <img src="project1.jpg" alt="CPU Desktop UI" loading="lazy" width="512" height="340">
+        <h3>CPU Desktop UI</h3>
+        <p>A custom desktop interface showcasing real-time CPU monitoring and resource tracking. 
+           Built with a focus on clarity and minimalism, the tool allows users to visualize performance trends quickly and make informed adjustments.</p>
+        <p><strong>Role/Impact:</strong> Designed intuitive UI improving accessibility for hardware diagnostics.</p>
+        <p><strong>Tech/Tools:</strong> HTML, CSS, JavaScript</p>
+        <a href="#">View Project →</a>
+      </div>
+
+      <!-- TODO: Replace with your actual project image + link -->
+      <div class="project">
+        <img src="project2.jpg" alt="Self-Learning Introductory SQL" loading="lazy" width="378" height="225">
+        <h3>Self-Learning Introductory SQL</h3>
+        <p>An interactive learning tool to practice SQL fundamentals with guided exercises. 
+           It simulates real-world database problems, making it easier for beginners to understand concepts like queries, joins, and aggregations.</p>
+        <p><strong>Role/Impact:</strong> Created database scenarios, boosting learners’ confidence in SQL queries.</p>
+        <p><strong>Tech/Tools:</strong> SQL, SQLite, DataCamp</p>
+        <a href="#">View Project →</a>
+      </div>
+
+      <!-- TODO: Replace with your actual project image + link -->
+      <div class="project">
+        <img src="project3.jpg" alt="DIY building bed frame" loading="lazy" width="500" height="500">
+        <h3>DIY Building Bed Frame</h3>
+        <p>Hands-on project constructing a durable bed frame using cost-effective materials. 
+           This project required translating design plans into a finished product, emphasizing problem-solving, craftsmanship, and attention to detail.</p>
+        <p><strong>Role/Impact:</strong> Applied project planning, design, and assembly techniques to build a functional product.</p>
+        <p><strong>Tech/Tools:</strong> Power tools, CAD planning</p>
+        <a href="#">View Project →</a>
+      </div>
+    </section>
+
+    <footer>
+      <h2>Contact</h2>
+      <p>
+        <a href="https://www.linkedin.com/in/aaron-ng-bba32517a/" target="_blank">LinkedIn</a> |
+        <a href="mailto:aaronng@arizona.edu">aaronng@arizona.edu</a> |
+        <a href="https://github.com/aaronng999" target="_blank">GitHub</a> |
+        <a href="https://aaronng.github.io" target="_blank">Portfolio</a>
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    function toggleTheme() {
+      const current = document.documentElement.getAttribute('data-theme');
+      document.documentElement.setAttribute('data-theme', current === 'dark' ? 'light' : 'dark');
+    }
+  </script>
+</body>
+</html>
